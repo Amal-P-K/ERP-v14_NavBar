@@ -11,7 +11,7 @@ app_license = "MIT"
 # include js, css files in header of desk.html
 # app_include_css = "/assets/navbar_test/css/navbar_test.css"
 # app_include_js = "/assets/navbar_test/js/navbar_test.js"
-
+app_include_js = "/assets/navbar_test/js/navbar.js"
 # include js, css files in header of web template
 # web_include_css = "/assets/navbar_test/css/navbar_test.css"
 # web_include_js = "/assets/navbar_test/js/navbar_test.js"
